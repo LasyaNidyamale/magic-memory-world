@@ -1,0 +1,127 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Magic Memory World</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div id="app">
+
+        <header>
+            <h1>✨ Magic Memory World ✨</h1>
+            <p>Challenge your memory. Unlock the magic!</p>
+        </header>
+
+        <!-- Welcome Screen -->
+        <main id="home-screen" class="screen">
+            <div class="panel">
+                <h2>Welcome, Memory Master!</h2>
+                <p>Enter your name to begin your adventure.</p>
+
+                <input
+                    type="text"
+                    id="player-name"
+                    placeholder="Enter your name"
+                    maxlength="25"
+                >
+
+                <button id="start-button">Start Adventure 🚀</button>
+            </div>
+        </main>
+
+        <!-- Difficulty Screen -->
+        <main id="difficulty-screen" class="screen hidden">
+            <div class="panel">
+                <h2>Choose Your Challenge</h2>
+
+                <button class="difficulty-button" data-level="Easy">
+                    🌱 Easy
+                </button>
+
+                <button class="difficulty-button" data-level="Medium">
+                    ⚡ Medium
+                </button>
+
+                <button class="difficulty-button" data-level="Hard">
+                    🔥 Hard
+                </button>
+            </div>
+        </main>
+
+        <!-- Instructions Screen -->
+        <main id="instructions-screen" class="screen hidden">
+            <div class="panel">
+                <h2>How to Play 📖</h2>
+
+                <p>1. Flip two cards at a time.</p>
+                <p>2. Find matching pictures.</p>
+                <p>3. Match all pairs to win.</p>
+                <p>4. Complete levels to unlock new challenges.</p>
+
+                <button id="play-button">Let's Play 🎮</button>
+            </div>
+        </main>
+
+        <!-- Game Screen -->
+        <main id="game-screen" class="screen hidden">
+            <div class="game-info">
+                <span>Player: <b id="display-name"></b></span>
+                <span>Level: <b id="level-number">1</b>/100</span>
+                <span>Time: <b id="timer">0</b>s</span>
+                <span>Moves: <b id="moves">0</b></span>
+                <span>Score: <b id="score">0</b></span>
+            </div>
+
+            <div id="game-board"></div>
+
+            <button id="back-button">Back to Levels</button>
+        </main>
+
+        <!-- Levels Screen -->
+        <main id="levels-screen" class="screen hidden">
+            <div class="panel">
+                <h2>Choose Your Level 🏆</h2>
+
+                <div id="levels-list"></div>
+
+                <button id="home-button">Home</button>
+            </div>
+        </main>
+
+        <!-- History Screen -->
+        <main id="history-screen" class="screen hidden">
+            <div class="panel">
+                <h2>Game History 📜</h2>
+
+                <div id="history-list"></div>
+
+                <button id="history-back-button">Home</button>
+            </div>
+        </main>
+
+        <!-- Victory Screen -->
+        <main id="win-screen" class="screen hidden">
+            <div class="panel">
+                <h2>🎉 Amazing! You Won! 🎉</h2>
+
+                <p id="win-message"></p>
+
+                <button id="next-level-button">
+                    Next Level ➜
+                </button>
+
+                <button id="levels-button">
+                    View Levels
+                </button>
+            </div>
+        </main>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
